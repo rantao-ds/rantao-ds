@@ -45,17 +45,17 @@ Here are my projects:
 
 > #### Technical Highlights
 
-- Wrangled 309,547 Census PUMS microdata records (IPUMS ACS 2024 5-year estimates) for Massachusetts into an analytical sample of 76,899 older adults (65+), categorized into three generational cohorts: **Greatest Generation**, **Silent Generation**, and **Baby Boomers**. Applied personal survey weights (PERWT) for population-level analysis.
+- Wrangled 309,547 Census PUMS microdata records (IPUMS ACS 2024 5-year estimates) for Massachusetts into an analytical sample of 76,899 older adults (65+), categorized into three generational cohorts: Greatest Generation, Silent Generation, and Baby Boomers. Applied personal survey weights (PERWT) for population-level analysis.
 
 - Referenced Lawton's Person–Environment (P–E) Fit framework (B = f(P, E, P × E)) and incorporated Financial Security (F) as an additional dimension, organizing variables into three analytical frameworks for exploratory data analysis (EDA):
     
-    - **Environmental Factors (E)**: Community Dwelling, Housing Tenure, Living Arrangements.  
+    - Environmental Factors (E): Community Dwelling, Housing Tenure, Living Arrangements.  
 
 
-    - **Personal Functional Capacity (P)**: ADL, IADL, Cognitive, and Sensory Limitations.
+    - Personal Functional Capacity (P): ADL, IADL, Cognitive, and Sensory Limitations.
 
 
-    - **Personal Financial Security (F)**: Federal Poverty Level (FPL), Medicare, Medicaid, Support Income, and Family Financial Support.
+    - Personal Financial Security (F): Federal Poverty Level (FPL), Medicare, Medicaid, Support Income, and Family Financial Support.
 
 
 - Created spatial gradient maps in ArcGIS Online using IPUMS ACS and NHGIS data to identify vulnerable older adult populations and their geographic distribution. Integrated HUD Section 202 property locations and unit supply to examine their geographic relationship with population vulnerability.
