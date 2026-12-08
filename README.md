@@ -138,3 +138,9 @@ Here are my projects:
 - *Non-Linear Weather Response*: Quadratic regression modeling (R² = 0.651) shows that weather relationships are non-linear rather than strictly linear. Daily ridership increases with temperature until reaching a peak at 25.7°C (78°F), after which extreme summer heat and rainfall suppress riding demand.
 
 - *Post-Pandemic Demand Recovery*: Total annual ridership grew by 57.2% between 2021 and 2023. Weekday casual ridership growth doubled member growth, consistent with a recovery in business travel and regional tourism.
+
+
+
+
+## Code Samples
+If you are interested in accessing code samples from any of my projects, please feel free to [submit a request](https://docs.google.com/forms/d/e/1FAIpQLScOptKd_NNhex9rYoXn4YPPKk992_-oyHJ-mGSck2Oq-tRXAg/viewform?usp=publish-editor).
