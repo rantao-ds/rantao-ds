@@ -30,7 +30,7 @@ With an academic background in Social Gerontology and Urban Planning, I'm intere
 
 * **Regression & Regularization:** Multiple Linear & Logistic Regression, Quadratic, Interaction & Categorical Modeling, Ridge, Lasso, and Elastic Net.
   
-* **Supervised & Unsupervised Machine Learning:** Support Vector Machines (SVM), Gaussian Naive Bayes, Random Forest, Principal Component Analysis (PCA), K-Means, Hierarchical Clustering.
+* **Supervised & Unsupervised Machine Learning:** Support Vector Machines (SVM), Gaussian Naive Bayes, Principal Component Analysis (PCA), K-Means, Hierarchical Clustering.
   
 * **Inference, Experimentation & Validation:** Hypothesis Testing, A/B Testing, K-Fold Cross-Validation, Classification Evaluation (ROC/AUC), Multicollinearity Diagnostics (Variance Inflation Factor), Heteroskedasticity Diagnostics (Robust/Clustered Standard Errors).
 
