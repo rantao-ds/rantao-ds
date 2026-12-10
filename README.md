@@ -80,7 +80,7 @@ Here are my projects:
 
 - Wrangled 989,530 Census PUMS microdata records (IPUMS ACS 2019 & 2024 5-year estimates) for Los Angeles County into an analytical sample of 120,505 stable working renters, applying personal survey weights (PERWT) for population-level analysis.
     
-- Engineered four household classifications based on living arrangements (Single, Roommate-only, Family-only, and Mixed) with custom rent-burden formulas tailored to each household structure.
+- Developed four household classifications based on living arrangements (Single, Roommate-only, Family-only, and Mixed) with custom rent-burden formulas tailored to each household structure.
   
 - Established two analytical frameworks for EDA and modeling: Group One (individual-level nonfamily renters) and Group Two (household-level family renters).
 
@@ -93,7 +93,7 @@ Here are my projects:
 
 - *Shift in the Classic Trade-Off*: Across both analytical frameworks, commute times remain structurally consistent around 30 minutes regardless of income. The trade-off is not about exchanging longer commutes for cheaper housing, but rather how living arrangements, the number of working earners, and dependent children shape renters' housing cost burdens within that fixed 30-minute radius.
   
-- *The "Privacy Tax" on Living Alone*: Single renters pay a clear premium to maintain their own space, dedicating a larger share of their income to housing than any other group. Barely half of single-person households (53.6%) fall into the affordable category (rent burden < 30%), and they are the only group whose average rent burden crosses the 30% threshold (at 33.3%). In contrast, all other living arrangements average below 30%, with the large majority of households maintaining affordable rent by sharing housing costs with roommates or family.
+- *The "Privacy Tax" on Living Alone*: Single renters pay a clear premium to maintain their own space, dedicating a larger share of their income to housing than any other group. Only 53.6% of single-person households maintain an affordable rent burden below 30%, while their average rent burden reaches 33.3%, the only group average exceeding this threshold. In contrast, all other living arrangements average below 30%, with the large majority of households maintaining affordable rent by sharing housing costs with roommates or family.
   
 - *Who Faces the Greatest Burden*: Using the 30/30 measure (>30% rent burden and >30-minute commute), the renters most likely to experience this dual burden are low-income workers, public transit riders, and single-earner families with dependent children. In contrast, having multiple working adults in the household provides the strongest protection against this combined financial and commuting strain.
 
@@ -106,7 +106,7 @@ Here are my projects:
 
 - Structured listings into Short-Term (30 nights or fewer) and Long-Term (>30 nights) datasets based on the Seattle Municipal Short-Term Rental Ordinance threshold.
   
-- Engineered custom operator features: classified short-term listings by municipal compliance status (legal, violation, unlicensed) and categorized long-term operators as corporate vs. residential by identifying professional property management companies (e.g., Blueground, Zeus).
+- Classified short-term listings by municipal compliance status (legal, violation, unlicensed) and long-term operators as corporate (e.g., Blueground) or individual residential hosts.
 
 - Estimated listing turnover rates using the Inside Airbnb "San Francisco Model", building two segmented multiple linear regression models (R² = 0.722 for short-term and R² = 0.830 for long-term), with model diagnostics including VIF tests for multicollinearity and robust standard errors for heteroskedasticity.
 
@@ -118,7 +118,7 @@ Here are my projects:
 
 - *Corporate vs. Residential Hosts*: In the long-term market, corporate operators offer more standardized monthly pricing that rarely exceeds $7,500. In contrast, residential listings show a much wider price spread, featuring larger homes or scenic neighborhood settings with occasional high-end outliers crossing $10,000 per month.
   
-- *Turnover & Location Patterns*: Econometric modeling reveals different turnover patterns across the two markets. In the short-term market, booking frequency is strongly associated with price and downtown convenience. In the long-term market, neighborhood location and price play only limited roles in turnover, which is instead primarily associated with host type, with residential listings turning over significantly faster than corporate-managed properties.
+- *Turnover & Location Patterns*: The analysis reveals different turnover patterns across the two markets. In the short-term market, booking frequency is strongly associated with price and downtown convenience. In the long-term market, neighborhood location and price play only limited roles in turnover, which is instead primarily associated with host type, with residential listings turning over significantly faster than corporate-managed properties.
   
 
 ### 4. [DC Capital Bikeshare: Ridership Analysis (2021–2023)](https://github.com/rantao-ds/DC-Capital-Bikeshare-Analysis-2021-2023)
@@ -126,11 +126,11 @@ Here are my projects:
 > #### Technical Highlights 
 - Wrangled 16,086,672 raw Capital Bikeshare trip records down to an analytical dataset of 9,451,314 rides across three complete years (2021–2023) by filtering invalid durations and applying the 24-hour rental agreement limit.
 
-- Merged 9.45 million individual trip records with local daily weather data. Engineered calendar features (weekend status, month) and trip behavioral features (pickup windows, duration, return timing, and trip pattern) for exploratory analysis.
+- Merged 9.45 million individual trip records with local daily weather data. Developed calendar features (weekend status, month) and trip behavior variables (pickup windows, duration, return timing, and trip patterns) for exploratory analysis.
   
-- Aggregated trips into 1,095 daily observations to estimate multiple linear regression, quadratic, and interaction models. Tested coefficient stability across Ridge, Lasso, and Elastic Net regularization.
+- Aggregated trips into 1,095 daily observations and applied multiple linear, quadratic, and interaction regression models. Compared baseline OLS against Ridge, Lasso, and Elastic Net regularization to assess coefficient stability and predictive performance.
     
-- Created spatial heatmaps in ArcGIS Online overlaid with D.C. Metro lines, Metro stations, and city boundaries to visualize ridership hotspots across user types, weekdays versus weekends, and pickup windows.
+- Created spatial maps and heatmaps in ArcGIS Online to visualize ridership hotspots by user type, weekday versus weekend, and pickup window across Washington, D.C.
   
 > #### Key Findings
 - *Commuter Corridors vs. Sightseeing Loops*: Members (60.5% of rides) use bikeshare for everyday transportation, primarily taking short point-to-point trips (averaging under 10 minutes) that connect residential neighborhoods to employment hubs like K Street and Navy Yard. In contrast, casual riders use the service for leisure, riding longer durations in loop patterns around the National Mall.
