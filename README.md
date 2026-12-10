@@ -108,7 +108,7 @@ Here are my projects:
   
 - Classified short-term listings by municipal compliance status (legal, violation, unlicensed) and long-term operators as corporate (e.g., Blueground) or individual residential hosts.
 
-- Estimated listing turnover rates using the Inside Airbnb "San Francisco Model", building two segmented multiple linear regression models (R² = 0.722 for short-term and R² = 0.830 for long-term), with model diagnostics including VIF tests for multicollinearity and robust standard errors for heteroskedasticity.
+- Estimated listing turnover rates referencing the Inside Airbnb "San Francisco Model" and developed separate multiple linear regression models for short-term and long-term listings (R² = 0.722 and 0.830, respectively), with model diagnostics including VIF tests for multicollinearity and robust standard errors for heteroskedasticity.
 
 - Created spatial maps and heatmaps in ArcGIS to examine the overall distribution of stay types, short-term compliance and price patterns, and long-term host types and monthly rates across Seattle's neighborhoods.
 
@@ -130,7 +130,7 @@ Here are my projects:
   
 - Aggregated trips into 1,095 daily observations and applied multiple linear, quadratic, and interaction regression models. Compared baseline OLS against Ridge, Lasso, and Elastic Net regularization to assess coefficient stability and predictive performance.
     
-- Created spatial maps and heatmaps in ArcGIS Online to visualize ridership hotspots by user type, weekday versus weekend, and pickup window across Washington, D.C.
+- Created spatial heatmaps in ArcGIS Online to visualize ridership hotspots by user type, weekday vs. weekend, and pickup time window across Washington, D.C., overlaid with D.C. Metro lines, stations, and city boundaries.
   
 > #### Key Findings
 - *Commuter Corridors vs. Sightseeing Loops*: Members (60.5% of rides) use bikeshare for daily transportation, primarily taking short point-to-point trips (averaging under 10 minutes) that connect residential neighborhoods to employment hubs like K Street and Navy Yard. In contrast, casual riders use the service for leisure, riding longer durations in loop patterns around the National Mall.
