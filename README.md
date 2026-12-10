@@ -133,7 +133,7 @@ Here are my projects:
 - Created spatial maps and heatmaps in ArcGIS Online to visualize ridership hotspots by user type, weekday versus weekend, and pickup window across Washington, D.C.
   
 > #### Key Findings
-- *Commuter Corridors vs. Sightseeing Loops*: Members (60.5% of rides) use bikeshare for everyday transportation, primarily taking short point-to-point trips (averaging under 10 minutes) that connect residential neighborhoods to employment hubs like K Street and Navy Yard. In contrast, casual riders use the service for leisure, riding longer durations in loop patterns around the National Mall.
+- *Commuter Corridors vs. Sightseeing Loops*: Members (60.5% of rides) use bikeshare for daily transportation, primarily taking short point-to-point trips (averaging under 10 minutes) that connect residential neighborhoods to employment hubs like K Street and Navy Yard. In contrast, casual riders use the service for leisure, riding longer durations in loop patterns around the National Mall.
   
 - *Non-Linear Weather Response*: Quadratic regression modeling (R² = 0.651) shows that weather relationships are non-linear rather than strictly linear. Daily ridership increases with temperature until reaching a peak at 25.7°C (78°F), after which extreme summer heat and rainfall suppress riding demand.
 
