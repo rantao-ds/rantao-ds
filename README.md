@@ -118,7 +118,7 @@ Here are my projects:
 
 - *Corporate vs. Residential Hosts*: In the long-term market, corporate operators offer more standardized monthly pricing, with listings rarely exceeding $7,500. In contrast, residential listings show a wider price spread, with occasional high-end outliers exceeding $10,000. Despite their more stable pricing, corporate listings have lower estimated turnover than residential listings.
   
-- *Turnover & Location Patterns*: In the short-term market, higher nightly prices are concentrated around the urban core, and estimated turnover is negatively associated with price. In the long-term market, higher monthly prices are more geographically dispersed, and estimated turnover is more strongly associated with host type, with residential listings showing higher estimated turnover than corporate listings.
+- *Turnover & Location Patterns*: In the short-term market, higher nightly prices are concentrated around the urban core, while estimated turnover is negatively associated with minimum-night requirements. In the long-term market, higher monthly prices are more geographically dispersed, while estimated turnover is more strongly associated with host type, with residential listings showing higher estimated turnover than corporate listings.
 
   
 
