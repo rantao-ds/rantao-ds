@@ -104,21 +104,22 @@ Here are my projects:
 
 - Wrangled raw Airbnb listing data by removing hotel rooms, inactive properties, and missing values, retaining an analytical sample of 4,891 active listings from 2021 to 2023.
 
-- Structured listings into Short-Term (30 nights or fewer) and Long-Term (>30 nights) datasets based on the Seattle Municipal Short-Term Rental Ordinance threshold.
+- Classified listings into Short-Term (minimum stay fewer than 30 nights) and Long-Term (minimum stay of 30 nights or more) datasets based on minimum-night requirements.
   
-- Classified short-term listings by municipal compliance status (legal, violation, unlicensed) and long-term operators as corporate (e.g., Blueground) or individual residential hosts.
+- Classified short-term listings by municipal compliance status (legal, violation, unlicensed) and long-term operators as corporate (e.g., Blueground) or residential hosts.
 
-- Estimated listing turnover rates referencing the Inside Airbnb "San Francisco Model" and developed separate multiple linear regression models for short-term and long-term listings (R² = 0.722 and 0.830, respectively), with model diagnostics including VIF tests for multicollinearity and robust standard errors for heteroskedasticity.
+- Estimated monthly listing turnover using the Inside Airbnb "San Francisco Model" as a reference, applying separate assumed review rates of 50% for short-term and 35% for long-term listings. Developed separate multiple linear regression models (R² = 0.722 and 0.829, respectively), with VIF tests and robust standard errors for model diagnostics.
 
-- Created spatial maps and heatmaps in ArcGIS to examine the overall distribution of stay types, short-term compliance and price patterns, and long-term host types and monthly rates across Seattle's neighborhoods.
+- Created spatial maps and heatmaps in ArcGIS Online to examine stay-type distributions, short-term compliance and pricing patterns, and long-term host types and monthly rates across Seattle neighborhoods.
 
 > ####  Key Findings
 
-- *STR Licensing Compliance*: Approximately 86% of short-term listings comply with Seattle's two-unit licensing rules. Statistical modeling and EDA show that compliance status has little impact on nightly pricing or turnover, suggesting that non-compliant listings have little influence on observed market prices.
+- *STR Licensing Compliance*: Approximately 86% of short-term listings comply with Seattle's two-unit licensing rules. Legal and violation listings show similar central pricing patterns, while compliance status has no statistically significant association with estimated turnover at the 5% level, suggesting that the licensing system maintains a largely compliant market without substantial differences in typical nightly prices.
 
-- *Corporate vs. Residential Hosts*: In the long-term market, corporate operators offer more standardized monthly pricing that rarely exceeds $7,500. In contrast, residential listings show a much wider price spread, featuring larger homes or scenic neighborhood settings with occasional high-end outliers crossing $10,000 per month.
+- *Corporate vs. Residential Hosts*: In the long-term market, corporate operators offer more standardized monthly pricing, with listings rarely exceeding $7,500. In contrast, residential listings show a wider price spread, with occasional high-end outliers exceeding $10,000. Despite their more stable pricing, corporate listings have lower estimated turnover than residential listings.
   
-- *Turnover & Location Patterns*: The analysis reveals different turnover patterns across the two markets. In the short-term market, booking frequency is strongly associated with price and downtown convenience. In the long-term market, neighborhood location and price play only limited roles in turnover, which is instead primarily associated with host type, with residential listings turning over significantly faster than corporate-managed properties.
+- *Turnover & Location Patterns*: In the short-term market, higher nightly prices are concentrated around the urban core, and estimated turnover is negatively associated with price. In the long-term market, higher monthly prices are more geographically dispersed, and estimated turnover is more strongly associated with host type, with residential listings showing higher estimated turnover than corporate listings.
+
   
 
 ### 4. [DC Capital Bikeshare: Ridership Analysis (2021–2023)](https://github.com/rantao-ds/DC-Capital-Bikeshare-Analysis-2021-2023)
